@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAtUtc": "2026-12-26T16:24:33.863Z",
+  "updatedAtUtc": "2026-12-26T16:45:47.858Z",
   "pinnedUrls": [
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction",
     "https://cksaksens.com/benefit-eligibility-finder/#us-2027-ctc-eitc",
@@ -15,7 +15,19 @@
     "https://cksaksens.com/todays-benefit-poll-community/",
     "https://cksaksens.com/australia-government-benefits-grants-lifestyle-updates/",
     "https://cksaksens.com/singapore-government-benefits-grants-lifestyle-updates/",
-    "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/"
+    "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/",
+    "https://cksaksens.com/global/en-sg/singapore-ecda-preschool-fee-caps-15000-subsidy-ceiling/",
+    "https://cksaksens.com/global/en-gb/hmrc-100k-household-tax-gap-dual-vs-single-earners/",
+    "https://cksaksens.com/global/de-ch/ahv-plafond-ehepaare-verlust-konkubinat/",
+    "https://cksaksens.com/global/en-ae/uae-family-foundation-article-17-corporate-tax-exemption/",
+    "https://cksaksens.com/global/en-ca/alberta-child-and-family-benefit-payout-thresholds/",
+    "https://cksaksens.com/global/en-ca/ontario-made-manufacturing-investment-tax-credit-ommitc-2026/",
+    "https://cksaksens.com/global/en-ca/alberta-seniors-benefit-asb-2026-2027-income-cutoff-calculator/",
+    "https://cksaksens.com/global/en-us/texas-homestead-exemption-2027-form-50-114-guide/",
+    "https://cksaksens.com/global/en-us/pennsylvania-property-tax-rent-rebate-dec-31-deadline/",
+    "https://cksaksens.com/global/en-us/family-dollar-ftc-63m-pricing-settlement-claim/",
+    "https://cksaksens.com/global/en-us/cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31/",
+    "https://cksaksens.com/global/en-us/pbgc-maximum-pension-guarantee-monthly-cap/"
   ],
   "pins": {
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction": {
@@ -60,13 +72,13 @@
     },
     "https://cksaksens.com/global/en-ca/nova-scotia-heating-assistance-rebate-harp-eligibility/": {
       "slug": "nova-scotia-heating-assistance-rebate-harp-eligibility",
-      "title": "Nova Scotia Heating Assistance Rebate Pays $400 Under HARP (2027)",
+      "title": "ManiInfo Global — 10-Country Tax, Benefit & Retirement Policy Intelligence (2027)",
       "link": "https://cksaksens.com/global/en-ca/nova-scotia-heating-assistance-rebate-harp-eligibility/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nova-scotia-heating-assistance-rebate-harp-eligibility.png",
-      "board": "US & Canada Tax & Paycheck Guides",
-      "template": "bar-chart",
-      "publishDate": "2026-12-31T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+      "board": "Retirement & Wealth Calculators",
+      "template": "check-card",
+      "publishDate": "2026-12-27T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
     },
     "https://cksaksens.com/usa-benefits/": {
       "slug": "usa-benefits",
@@ -150,13 +162,133 @@
     },
     "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/": {
       "slug": "nyc-150k-vs-austin-135k-net-pay-tax-breakdown",
-      "title": "NYC $150K Salary Pays $2,937 Less Cash Than Austin $135K (2027)",
+      "title": "🇺🇸 USA DATA FEATURE NYC $150K Salary Pays $2,937 Less Cash Than Austin $135K A single W-2 worker…",
       "link": "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nyc-150k-vs-austin-135k-net-pay-tax-breakdown.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "bar-chart",
+      "publishDate": "2026-12-28T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-sg/singapore-ecda-preschool-fee-caps-15000-subsidy-ceiling/": {
+      "slug": "singapore-ecda-preschool-fee-caps-15000-subsidy-ceiling",
+      "title": "🇸🇬 Singapore DATA FEATURE ECDA Sets $15,000 Subsidy Cap As Preschool Fee Cuts Lag ECDA lifts the…",
+      "link": "https://cksaksens.com/global/en-sg/singapore-ecda-preschool-fee-caps-15000-subsidy-ceiling/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/singapore-ecda-preschool-fee-caps-15000-subsidy-ceiling.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "check-card",
+      "publishDate": "2026-12-29T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-gb/hmrc-100k-household-tax-gap-dual-vs-single-earners/": {
+      "slug": "hmrc-100k-household-tax-gap-dual-vs-single-earners",
+      "title": "🇬🇧 UK DATA FEATURE HMRC £100k Household Tax Rules: Dual Earners Keep £12,819 Individual HMRC tax…",
+      "link": "https://cksaksens.com/global/en-gb/hmrc-100k-household-tax-gap-dual-vs-single-earners/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/hmrc-100k-household-tax-gap-dual-vs-single-earners.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "vs-comparison",
+      "publishDate": "2026-12-30T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/de-ch/ahv-plafond-ehepaare-verlust-konkubinat/": {
+      "slug": "ahv-plafond-ehepaare-verlust-konkubinat",
+      "title": "🇨🇭 Switzerland DATA FEATURE AHV-Plafond Kostet Ehepaare Bis Zu CHF 16'640 Rente Im Jahr Der…",
+      "link": "https://cksaksens.com/global/de-ch/ahv-plafond-ehepaare-verlust-konkubinat/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/ahv-plafond-ehepaare-verlust-konkubinat.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "bar-chart",
+      "publishDate": "2026-12-31T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-ae/uae-family-foundation-article-17-corporate-tax-exemption/": {
+      "slug": "uae-family-foundation-article-17-corporate-tax-exemption",
+      "title": "🇦🇪 UAE UAE Family Foundation Sets 0% Tax Rule Before Dec 31 Cutoff (2027)",
+      "link": "https://cksaksens.com/global/en-ae/uae-family-foundation-article-17-corporate-tax-exemption/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/uae-family-foundation-article-17-corporate-tax-exemption.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "check-card",
+      "publishDate": "2027-01-01T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-ca/alberta-child-and-family-benefit-payout-thresholds/": {
+      "slug": "alberta-child-and-family-benefit-payout-thresholds",
+      "title": "🇨🇦 Canada Alberta Child And Family Benefit Pays $5,882: Who Qualifies (2027)",
+      "link": "https://cksaksens.com/global/en-ca/alberta-child-and-family-benefit-payout-thresholds/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/alberta-child-and-family-benefit-payout-thresholds.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-02T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-ca/ontario-made-manufacturing-investment-tax-credit-ommitc-2026/": {
+      "slug": "ontario-made-manufacturing-investment-tax-credit-ommitc-2026",
+      "title": "🇨🇦 Canada Ontario OMMITC Unlocks 15% Credit Up To $3,000,000 Cap (2027)",
+      "link": "https://cksaksens.com/global/en-ca/ontario-made-manufacturing-investment-tax-credit-ommitc-2026/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/ontario-made-manufacturing-investment-tax-credit-ommitc-2026.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "bar-chart",
+      "publishDate": "2027-01-03T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-ca/alberta-seniors-benefit-asb-2026-2027-income-cutoff-calculator/": {
+      "slug": "alberta-seniors-benefit-asb-2026-2027-income-cutoff-calculator",
+      "title": "🇨🇦 Canada Alberta Seniors Benefit Unlocks $3,946 Max Payout & Rules (2027)",
+      "link": "https://cksaksens.com/global/en-ca/alberta-seniors-benefit-asb-2026-2027-income-cutoff-calculator/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/alberta-seniors-benefit-asb-2026-2027-income-cutoff-calculator.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "check-card",
+      "publishDate": "2027-01-04T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-us/texas-homestead-exemption-2027-form-50-114-guide/": {
+      "slug": "texas-homestead-exemption-2027-form-50-114-guide",
+      "title": "🇺🇸 USA Texas Homestead Exemption Cuts Taxes With $140K Shield (2027)",
+      "link": "https://cksaksens.com/global/en-us/texas-homestead-exemption-2027-form-50-114-guide/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/texas-homestead-exemption-2027-form-50-114-guide.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-05T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-us/pennsylvania-property-tax-rent-rebate-dec-31-deadline/": {
+      "slug": "pennsylvania-property-tax-rent-rebate-dec-31-deadline",
+      "title": "USA Tax, Benefit & Policy Guides (2027)",
+      "link": "https://cksaksens.com/global/en-us/pennsylvania-property-tax-rent-rebate-dec-31-deadline/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/pennsylvania-property-tax-rent-rebate-dec-31-deadline.png",
       "board": "Global Cost of Living & Data Stories",
+      "template": "check-card",
+      "publishDate": "2027-01-06T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-us/family-dollar-ftc-63m-pricing-settlement-claim/": {
+      "slug": "family-dollar-ftc-63m-pricing-settlement-claim",
+      "title": "⏱ 13 min read Family Dollar $63M FTC Deal Pays $5 Cards: How To Claim Family Dollar shoppers can…",
+      "link": "https://cksaksens.com/global/en-us/family-dollar-ftc-63m-pricing-settlement-claim/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/family-dollar-ftc-63m-pricing-settlement-claim.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2027-01-07T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-us/cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31/": {
+      "slug": "cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31",
+      "title": "⏱ 15 min read CMS Extends HealthCare.Gov Cutoff To Dec 22 In 29 States CMS extends HealthCare.gov…",
+      "link": "https://cksaksens.com/global/en-us/cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2027-01-08T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-us/pbgc-maximum-pension-guarantee-monthly-cap/": {
+      "slug": "pbgc-maximum-pension-guarantee-monthly-cap",
+      "title": "⏱ 14 min read PBGC Raises Maximum Pension Guarantee To $8,113.64 A Month PBGC raises the…",
+      "link": "https://cksaksens.com/global/en-us/pbgc-maximum-pension-guarantee-monthly-cap/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/pbgc-maximum-pension-guarantee-monthly-cap.png",
+      "board": "Retirement & Wealth Calculators",
       "template": "bar-chart",
       "publishDate": "2027-01-09T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
     }
   }
 }
