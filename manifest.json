@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "updatedAtUtc": "2026-12-26T16:24:33.863Z",
+  "pinnedUrls": [
+    "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction",
+    "https://cksaksens.com/benefit-eligibility-finder/#us-2027-ctc-eitc",
+    "https://cksaksens.com/retirement-equity-estimator/#2027-3-pillar-pension-equity",
+    "https://cksaksens.com/take-home-pay-calculator/#ca-2027-bpa-cpp-vs-uk-de",
+    "https://cksaksens.com/global/en-ca/nova-scotia-heating-assistance-rebate-harp-eligibility/",
+    "https://cksaksens.com/usa-benefits/",
+    "https://cksaksens.com/united-kingdom-government-benefits-grants-lifestyle-updates/",
+    "https://cksaksens.com/swiss-finance/",
+    "https://cksaksens.com/luxembourg-benefits/",
+    "https://cksaksens.com/new-zealand-government-benefits-grants-lifestyle-updates/",
+    "https://cksaksens.com/todays-benefit-poll-community/",
+    "https://cksaksens.com/australia-government-benefits-grants-lifestyle-updates/",
+    "https://cksaksens.com/singapore-government-benefits-grants-lifestyle-updates/",
+    "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/"
+  ],
+  "pins": {
+    "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction": {
+      "slug": "2027-us-standard-deduction-16600-33200-take-home-pay",
+      "title": "2027 US Standard Deduction: $16,600 Single vs $33,200 Married — Net Pay Calculator",
+      "link": "https://cksaksens.com/take-home-pay-calculator/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/2027-us-standard-deduction-16600-33200-take-home-pay.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "vs-comparison",
+      "publishDate": "2026-12-27T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/benefit-eligibility-finder/#us-2027-ctc-eitc": {
+      "slug": "2027-us-ctc-2300-max-eitc-8496-benefit-finder",
+      "title": "2027 US Benefits Confirmed: $2,300 Child Tax Credit & $8,496 Max EITC Finder",
+      "link": "https://cksaksens.com/benefit-eligibility-finder/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/2027-us-ctc-2300-max-eitc-8496-benefit-finder.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2026-12-28T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/retirement-equity-estimator/#2027-3-pillar-pension-equity": {
+      "slug": "2027-3-pillar-pension-stack-home-equity-ltv-guide",
+      "title": "2027 Retirement Guide: 3-Pillar Pension Stack & Home Equity Reverse Mortgage LTV",
+      "link": "https://cksaksens.com/retirement-equity-estimator/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/2027-3-pillar-pension-stack-home-equity-ltv-guide.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "bar-chart",
+      "publishDate": "2026-12-29T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/take-home-pay-calculator/#ca-2027-bpa-cpp-vs-uk-de": {
+      "slug": "2027-canada-bpa-16879-cpp-76700-vs-uk-de-tax",
+      "title": "Canada 2027 Tax Guide: $16,879 BPA & $76,700 CPP Ceiling vs UK & Germany",
+      "link": "https://cksaksens.com/take-home-pay-calculator/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/2027-canada-bpa-16879-cpp-76700-vs-uk-de-tax.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "vs-comparison",
+      "publishDate": "2026-12-30T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/global/en-ca/nova-scotia-heating-assistance-rebate-harp-eligibility/": {
+      "slug": "nova-scotia-heating-assistance-rebate-harp-eligibility",
+      "title": "Nova Scotia Heating Assistance Rebate Pays $400 Under HARP (2027)",
+      "link": "https://cksaksens.com/global/en-ca/nova-scotia-heating-assistance-rebate-harp-eligibility/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nova-scotia-heating-assistance-rebate-harp-eligibility.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "bar-chart",
+      "publishDate": "2026-12-31T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/usa-benefits/": {
+      "slug": "usa-benefits",
+      "title": "USA Guide 2026",
+      "link": "https://cksaksens.com/usa-benefits/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/usa-benefits.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "check-card",
+      "publishDate": "2027-01-01T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/united-kingdom-government-benefits-grants-lifestyle-updates/": {
+      "slug": "united-kingdom-government-benefits-grants-lifestyle-updates",
+      "title": "United Kingdom Tax, Benefit & Policy Guides (£100,000) (2027)",
+      "link": "https://cksaksens.com/united-kingdom-government-benefits-grants-lifestyle-updates/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/united-kingdom-government-benefits-grants-lifestyle-updates.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-02T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/swiss-finance/": {
+      "slug": "swiss-finance",
+      "title": "Switzerland Tax, Benefit & Policy Guides (CHF 3) (2027)",
+      "link": "https://cksaksens.com/swiss-finance/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/swiss-finance.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "bar-chart",
+      "publishDate": "2027-01-03T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/luxembourg-benefits/": {
+      "slug": "luxembourg-benefits",
+      "title": "Luxembourg Tax, Benefit & Policy Guides (2027)",
+      "link": "https://cksaksens.com/luxembourg-benefits/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/luxembourg-benefits.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-04T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/new-zealand-government-benefits-grants-lifestyle-updates/": {
+      "slug": "new-zealand-government-benefits-grants-lifestyle-updates",
+      "title": "New Zealand Tax, Benefit & Policy Guides (2027)",
+      "link": "https://cksaksens.com/new-zealand-government-benefits-grants-lifestyle-updates/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/new-zealand-government-benefits-grants-lifestyle-updates.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-05T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/todays-benefit-poll-community/": {
+      "slug": "todays-benefit-poll-community",
+      "title": "🗳️ Today's Poll ($32,900) (2027)",
+      "link": "https://cksaksens.com/todays-benefit-poll-community/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/todays-benefit-poll-community.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "bar-chart",
+      "publishDate": "2027-01-06T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/australia-government-benefits-grants-lifestyle-updates/": {
+      "slug": "australia-government-benefits-grants-lifestyle-updates",
+      "title": "Australia Tax, Benefit & Policy Guides (2027)",
+      "link": "https://cksaksens.com/australia-government-benefits-grants-lifestyle-updates/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/australia-government-benefits-grants-lifestyle-updates.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "check-card",
+      "publishDate": "2027-01-07T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/singapore-government-benefits-grants-lifestyle-updates/": {
+      "slug": "singapore-government-benefits-grants-lifestyle-updates",
+      "title": "Singapore Tax, Benefit & Policy Guides (2027)",
+      "link": "https://cksaksens.com/singapore-government-benefits-grants-lifestyle-updates/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/singapore-government-benefits-grants-lifestyle-updates.png",
+      "board": "Global Cost of Living & Data Stories",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-08T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    },
+    "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/": {
+      "slug": "nyc-150k-vs-austin-135k-net-pay-tax-breakdown",
+      "title": "NYC $150K Salary Pays $2,937 Less Cash Than Austin $135K (2027)",
+      "link": "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nyc-150k-vs-austin-135k-net-pay-tax-breakdown.png",
+      "board": "Global Cost of Living & Data Stories",
+      "template": "bar-chart",
+      "publishDate": "2027-01-09T14:00:00",
+      "pinnedAtUtc": "2026-12-26T16:24:33.863Z"
+    }
+  }
+}
