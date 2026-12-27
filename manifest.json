@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAtUtc": "2026-12-26T16:45:47.858Z",
+  "updatedAtUtc": "2026-12-27T21:24:57.284Z",
   "pinnedUrls": [
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction",
     "https://cksaksens.com/benefit-eligibility-finder/#us-2027-ctc-eitc",
@@ -27,7 +27,21 @@
     "https://cksaksens.com/global/en-us/pennsylvania-property-tax-rent-rebate-dec-31-deadline/",
     "https://cksaksens.com/global/en-us/family-dollar-ftc-63m-pricing-settlement-claim/",
     "https://cksaksens.com/global/en-us/cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31/",
-    "https://cksaksens.com/global/en-us/pbgc-maximum-pension-guarantee-monthly-cap/"
+    "https://cksaksens.com/global/en-us/pbgc-maximum-pension-guarantee-monthly-cap/",
+    "https://cksaksens.com/global/en-gb/scotland-pension-age-winter-heating-payment-rates-clawback/",
+    "https://cksaksens.com/global/en-au/retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff/",
+    "https://cksaksens.com/global/en-us/california-young-child-tax-credit-caleitc-form-3514/",
+    "https://cksaksens.com/global/en-us/2027-irs-section-199a-qbi-deduction-limits-form-8995/",
+    "https://cksaksens.com/global/en-ca/canada-national-heat-pump-rebate-grant-eligibility/",
+    "https://cksaksens.com/global/en-gb/northern-ireland-childcare-subsidy-203-monthly-cap/",
+    "https://cksaksens.com/global/en-us/irs-savers-match-2027-notice-2026-48-form-8880-a-rules/",
+    "https://cksaksens.com/global/en-us/irs-section-179-vs-100-bonus-depreciation-2027-cap-suv-limit/",
+    "https://cksaksens.com/global/en-ca/bc-home-owner-grant-threshold-rules/",
+    "https://cksaksens.com/global/en-gb/north-wales-innovation-growth-fund-sme-grants/",
+    "https://cksaksens.com/global/en-au/nsw-fee-relief-long-day-care-preschool-rebates/",
+    "https://cksaksens.com/global/en-nz/nz-term-deposits-vs-pie-funds-28-pir-39-rwt-tax-split/",
+    "https://cksaksens.com/global/en-us/california-minimum-wage-exempt-salary-thresholds-2027/",
+    "https://cksaksens.com/global/en-ca/bc-affordable-child-care-benefit-monthly-rates-income-cutoff/"
   ],
   "pins": {
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction": {
@@ -289,6 +303,146 @@
       "template": "bar-chart",
       "publishDate": "2027-01-09T14:00:00",
       "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+    },
+    "https://cksaksens.com/global/en-gb/scotland-pension-age-winter-heating-payment-rates-clawback/": {
+      "slug": "scotland-pension-age-winter-heating-payment-rates-clawback",
+      "title": "Pension Age Winter Heating Pays £316.70 Under £35,000 Cap (2027)",
+      "link": "https://cksaksens.com/global/en-gb/scotland-pension-age-winter-heating-payment-rates-clawback/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/scotland-pension-age-winter-heating-payment-rates-clawback.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "vs-comparison",
+      "publishDate": "2026-12-28T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-au/retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff/": {
+      "slug": "retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff",
+      "title": "ManiInfo Global — 10-Country Tax, Benefit & Retirement Policy Intelligence (2027)",
+      "link": "https://cksaksens.com/global/en-au/retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "check-card",
+      "publishDate": "2026-12-29T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-us/california-young-child-tax-credit-caleitc-form-3514/": {
+      "slug": "california-young-child-tax-credit-caleitc-form-3514",
+      "title": "California Young Child Tax Credit Pays $1,229 on Form 3514 (2027)",
+      "link": "https://cksaksens.com/global/en-us/california-young-child-tax-credit-caleitc-form-3514/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/california-young-child-tax-credit-caleitc-form-3514.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2026-12-30T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-us/2027-irs-section-199a-qbi-deduction-limits-form-8995/": {
+      "slug": "2027-irs-section-199a-qbi-deduction-limits-form-8995",
+      "title": "IRS QBI Deduction Expands $416,600 Cap & How to Claim (2027)",
+      "link": "https://cksaksens.com/global/en-us/2027-irs-section-199a-qbi-deduction-limits-form-8995/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/2027-irs-section-199a-qbi-deduction-limits-form-8995.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2026-12-31T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-ca/canada-national-heat-pump-rebate-grant-eligibility/": {
+      "slug": "canada-national-heat-pump-rebate-grant-eligibility",
+      "title": "Canada National Heat Pump Rebate Pays Up to $10,000 Grant (2027)",
+      "link": "https://cksaksens.com/global/en-ca/canada-national-heat-pump-rebate-grant-eligibility/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/canada-national-heat-pump-rebate-grant-eligibility.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2027-01-01T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-gb/northern-ireland-childcare-subsidy-203-monthly-cap/": {
+      "slug": "northern-ireland-childcare-subsidy-203-monthly-cap",
+      "title": "Northern Ireland Childcare Subsidy Sets £203 Monthly Cap (2027)",
+      "link": "https://cksaksens.com/global/en-gb/northern-ireland-childcare-subsidy-203-monthly-cap/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/northern-ireland-childcare-subsidy-203-monthly-cap.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-02T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-us/irs-savers-match-2027-notice-2026-48-form-8880-a-rules/": {
+      "slug": "irs-savers-match-2027-notice-2026-48-form-8880-a-rules",
+      "title": "IRS Saver’s Match Unlocks $1,000 Direct Deposit & MAGI Rules (2027)",
+      "link": "https://cksaksens.com/global/en-us/irs-savers-match-2027-notice-2026-48-form-8880-a-rules/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/irs-savers-match-2027-notice-2026-48-form-8880-a-rules.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2027-01-03T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-us/irs-section-179-vs-100-bonus-depreciation-2027-cap-suv-limit/": {
+      "slug": "irs-section-179-vs-100-bonus-depreciation-2027-cap-suv-limit",
+      "title": "IRS Section 179 Unlocks $2.64M Cap & 100% Bonus Rules (2027)",
+      "link": "https://cksaksens.com/global/en-us/irs-section-179-vs-100-bonus-depreciation-2027-cap-suv-limit/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/irs-section-179-vs-100-bonus-depreciation-2027-cap-suv-limit.png",
+      "board": "Global Cost of Living & Data Stories",
+      "template": "bar-chart",
+      "publishDate": "2027-01-04T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-ca/bc-home-owner-grant-threshold-rules/": {
+      "slug": "bc-home-owner-grant-threshold-rules",
+      "title": "BC Home Owner Grant Sets $2,075,000 Cap and Pays Up to $845 (2027)",
+      "link": "https://cksaksens.com/global/en-ca/bc-home-owner-grant-threshold-rules/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/bc-home-owner-grant-threshold-rules.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2027-01-05T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-gb/north-wales-innovation-growth-fund-sme-grants/": {
+      "slug": "north-wales-innovation-growth-fund-sme-grants",
+      "title": "North Wales Innovation Growth Fund Sets £500,000 SME Grants (2027)",
+      "link": "https://cksaksens.com/global/en-gb/north-wales-innovation-growth-fund-sme-grants/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/north-wales-innovation-growth-fund-sme-grants.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-06T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-au/nsw-fee-relief-long-day-care-preschool-rebates/": {
+      "slug": "nsw-fee-relief-long-day-care-preschool-rebates",
+      "title": "NSW Long Day Care Fee Relief Sets $2,625 Cap: Who Qualifies (2027)",
+      "link": "https://cksaksens.com/global/en-au/nsw-fee-relief-long-day-care-preschool-rebates/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nsw-fee-relief-long-day-care-preschool-rebates.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-07T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-nz/nz-term-deposits-vs-pie-funds-28-pir-39-rwt-tax-split/": {
+      "slug": "nz-term-deposits-vs-pie-funds-28-pir-39-rwt-tax-split",
+      "title": "NZ Term Deposits vs PIE Funds: Why 28% PIR Beats 39% Tax (2027)",
+      "link": "https://cksaksens.com/global/en-nz/nz-term-deposits-vs-pie-funds-28-pir-39-rwt-tax-split/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nz-term-deposits-vs-pie-funds-28-pir-39-rwt-tax-split.png",
+      "board": "Global Cost of Living & Data Stories",
+      "template": "check-card",
+      "publishDate": "2027-01-08T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-us/california-minimum-wage-exempt-salary-thresholds-2027/": {
+      "slug": "california-minimum-wage-exempt-salary-thresholds-2027",
+      "title": "California Minimum Wage & Exempt Salary: Who Qualifies (2027)",
+      "link": "https://cksaksens.com/global/en-us/california-minimum-wage-exempt-salary-thresholds-2027/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/california-minimum-wage-exempt-salary-thresholds-2027.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2027-01-09T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-ca/bc-affordable-child-care-benefit-monthly-rates-income-cutoff/": {
+      "slug": "bc-affordable-child-care-benefit-monthly-rates-income-cutoff",
+      "title": "BC Affordable Child Care Benefit Pays $1,250 Monthly Max (2027)",
+      "link": "https://cksaksens.com/global/en-ca/bc-affordable-child-care-benefit-monthly-rates-income-cutoff/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/bc-affordable-child-care-benefit-monthly-rates-income-cutoff.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2027-01-10T14:00:00",
+      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
     }
   }
 }
