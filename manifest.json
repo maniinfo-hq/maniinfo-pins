@@ -1,7 +1,7 @@
 {
   "version": 2,
   "extractorVersion": 2,
-  "updatedAtUtc": "2026-12-29T03:50:36.044Z",
+  "updatedAtUtc": "2026-12-29T05:43:05.517Z",
   "pinnedUrls": [
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction",
     "https://cksaksens.com/benefit-eligibility-finder/#us-2027-ctc-eitc",
@@ -56,7 +56,9 @@
     "https://cksaksens.com/global/en-au/solar-victoria-pv-rebate-1400-grant-150k-income-cap/",
     "https://cksaksens.com/global/en-gb/uk-small-business-rate-relief-2026-2027-rhl-cap-multipliers/",
     "https://cksaksens.com/global/en-au/qantas-class-action-settlement-payout-eligibility-australia/",
-    "https://cksaksens.com/global/en-gb/ofgem-power-cut-smart-meter-compensation-2026-uk-gsop/"
+    "https://cksaksens.com/global/en-gb/ofgem-power-cut-smart-meter-compensation-2026-uk-gsop/",
+    "https://cksaksens.com/global/en-us/ftc-fortnite-refunds-round-3-payout-rules/",
+    "https://cksaksens.com/global/en-gb/england-crisis-and-resilience-fund-council-housing-payments/"
   ],
   "pins": {
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction": {
@@ -101,13 +103,17 @@
     },
     "https://cksaksens.com/global/en-ca/nova-scotia-heating-assistance-rebate-harp-eligibility/": {
       "slug": "nova-scotia-heating-assistance-rebate-harp-eligibility",
-      "title": "ManiInfo Global — 10-Country Tax, Benefit & Retirement Policy Intelligence (2027)",
+      "title": "Nova Scotia Heating Assistance Rebate Pays $400 Under HARP (2027)",
       "link": "https://cksaksens.com/global/en-ca/nova-scotia-heating-assistance-rebate-harp-eligibility/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nova-scotia-heating-assistance-rebate-harp-eligibility.png",
-      "board": "Retirement & Wealth Calculators",
-      "template": "check-card",
-      "publishDate": "2026-12-27T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-05T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "35119ea2cd62399d",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Service Nova Scotia — HARP 2026–2027 Application Form"
     },
     "https://cksaksens.com/usa-benefits/": {
       "slug": "usa-benefits",
@@ -191,13 +197,17 @@
     },
     "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/": {
       "slug": "nyc-150k-vs-austin-135k-net-pay-tax-breakdown",
-      "title": "🇺🇸 USA DATA FEATURE NYC $150K Salary Pays $2,937 Less Cash Than Austin $135K A single W-2 worker…",
+      "title": "NYC $150K Salary Pays $2,937 Less Cash Than Austin $135K (2027)",
       "link": "https://cksaksens.com/global/en-us/nyc-150k-vs-austin-135k-net-pay-tax-breakdown/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nyc-150k-vs-austin-135k-net-pay-tax-breakdown.png",
-      "board": "Retirement & Wealth Calculators",
+      "board": "Global Cost of Living & Data Stories",
       "template": "bar-chart",
-      "publishDate": "2026-12-28T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+      "publishDate": "2027-01-03T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "f5160f46dc509025",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "IRS Rev. Proc. 2026-35, SSA 2027 Notice & NYS Tax Schedules"
     },
     "https://cksaksens.com/global/en-sg/singapore-ecda-preschool-fee-caps-15000-subsidy-ceiling/": {
       "slug": "singapore-ecda-preschool-fee-caps-15000-subsidy-ceiling",
@@ -211,13 +221,17 @@
     },
     "https://cksaksens.com/global/en-gb/hmrc-100k-household-tax-gap-dual-vs-single-earners/": {
       "slug": "hmrc-100k-household-tax-gap-dual-vs-single-earners",
-      "title": "🇬🇧 UK DATA FEATURE HMRC £100k Household Tax Rules: Dual Earners Keep £12,819 Individual HMRC tax…",
+      "title": "HMRC £100k Household Tax Rules: Dual Earners Keep £12,819 (2027)",
       "link": "https://cksaksens.com/global/en-gb/hmrc-100k-household-tax-gap-dual-vs-single-earners/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/hmrc-100k-household-tax-gap-dual-vs-single-earners.png",
-      "board": "Retirement & Wealth Calculators",
-      "template": "vs-comparison",
-      "publishDate": "2026-12-30T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+      "board": "Global Cost of Living & Data Stories",
+      "template": "bar-chart",
+      "publishDate": "2027-01-06T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "6284a2a102b93c34",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "HMRC & GOV.UK — 2026/27 Income Tax, NI & Child Benefit Schedules"
     },
     "https://cksaksens.com/global/de-ch/ahv-plafond-ehepaare-verlust-konkubinat/": {
       "slug": "ahv-plafond-ehepaare-verlust-konkubinat",
@@ -241,23 +255,31 @@
     },
     "https://cksaksens.com/global/en-ca/alberta-child-and-family-benefit-payout-thresholds/": {
       "slug": "alberta-child-and-family-benefit-payout-thresholds",
-      "title": "🇨🇦 Canada Alberta Child And Family Benefit Pays $5,882: Who Qualifies (2027)",
+      "title": "Alberta Child and Family Benefit Pays $5,882: Who Qualifies (2027)",
       "link": "https://cksaksens.com/global/en-ca/alberta-child-and-family-benefit-payout-thresholds/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/alberta-child-and-family-benefit-payout-thresholds.png",
-      "board": "Retirement & Wealth Calculators",
+      "board": "US & Canada Tax & Paycheck Guides",
       "template": "vs-comparison",
-      "publishDate": "2027-01-02T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+      "publishDate": "2026-12-30T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "dc4e24eb99681dec",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Government of Alberta & CRA — ACFB July 2026–June 2027 Schedule"
     },
     "https://cksaksens.com/global/en-ca/ontario-made-manufacturing-investment-tax-credit-ommitc-2026/": {
       "slug": "ontario-made-manufacturing-investment-tax-credit-ommitc-2026",
-      "title": "🇨🇦 Canada Ontario OMMITC Unlocks 15% Credit Up To $3,000,000 Cap (2027)",
+      "title": "Ontario OMMITC Unlocks 15% Credit Up to $3,000,000 Cap (2027)",
       "link": "https://cksaksens.com/global/en-ca/ontario-made-manufacturing-investment-tax-credit-ommitc-2026/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/ontario-made-manufacturing-investment-tax-credit-ommitc-2026.png",
-      "board": "Retirement & Wealth Calculators",
-      "template": "bar-chart",
-      "publishDate": "2027-01-03T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-02T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "1111c5e1eb0f0fd1",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Ontario Ministry of Finance & CRA — Form T2 Schedule 572 (Bill 68)"
     },
     "https://cksaksens.com/global/en-ca/alberta-seniors-benefit-asb-2026-2027-income-cutoff-calculator/": {
       "slug": "alberta-seniors-benefit-asb-2026-2027-income-cutoff-calculator",
@@ -281,33 +303,45 @@
     },
     "https://cksaksens.com/global/en-us/pennsylvania-property-tax-rent-rebate-dec-31-deadline/": {
       "slug": "pennsylvania-property-tax-rent-rebate-dec-31-deadline",
-      "title": "USA Tax, Benefit & Policy Guides (2027)",
+      "title": "PA Property Tax Rent Rebate Pays $1,500 Before Dec 31 Cutoff (2027)",
       "link": "https://cksaksens.com/global/en-us/pennsylvania-property-tax-rent-rebate-dec-31-deadline/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/pennsylvania-property-tax-rent-rebate-dec-31-deadline.png",
-      "board": "Global Cost of Living & Data Stories",
-      "template": "check-card",
-      "publishDate": "2027-01-06T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
-    },
-    "https://cksaksens.com/global/en-us/family-dollar-ftc-63m-pricing-settlement-claim/": {
-      "slug": "family-dollar-ftc-63m-pricing-settlement-claim",
-      "title": "⏱ 13 min read Family Dollar $63M FTC Deal Pays $5 Cards: How To Claim Family Dollar shoppers can…",
-      "link": "https://cksaksens.com/global/en-us/family-dollar-ftc-63m-pricing-settlement-claim/",
-      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/family-dollar-ftc-63m-pricing-settlement-claim.png",
       "board": "US & Canada Tax & Paycheck Guides",
       "template": "check-card",
       "publishDate": "2027-01-07T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "82557807435f3b22",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Pennsylvania Department of Revenue — Form PA-1000 & PA-1000 RC"
+    },
+    "https://cksaksens.com/global/en-us/family-dollar-ftc-63m-pricing-settlement-claim/": {
+      "slug": "family-dollar-ftc-63m-pricing-settlement-claim",
+      "title": "Family Dollar $63M FTC Deal Pays $5 Cards: How to Claim (2027)",
+      "link": "https://cksaksens.com/global/en-us/family-dollar-ftc-63m-pricing-settlement-claim/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/family-dollar-ftc-63m-pricing-settlement-claim.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-08T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "cb03421c590212ed",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Federal Trade Commission (FTC) — Stipulated Order Nov. 18, 2026"
     },
     "https://cksaksens.com/global/en-us/cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31/": {
       "slug": "cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31",
-      "title": "⏱ 15 min read CMS Extends HealthCare.Gov Cutoff To Dec 22 In 29 States CMS extends HealthCare.gov…",
+      "title": "CMS Extends HealthCare.gov Cutoff to Dec 22 in 29 States (2027)",
       "link": "https://cksaksens.com/global/en-us/cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/cms-extends-healthcare-gov-open-enrollment-dec-22-jan-31.png",
       "board": "US & Canada Tax & Paycheck Guides",
-      "template": "check-card",
-      "publishDate": "2027-01-08T14:00:00",
-      "pinnedAtUtc": "2026-12-26T16:45:47.858Z"
+      "template": "bar-chart",
+      "publishDate": "2027-01-12T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "9b15ca29b46ae7d2",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Centers for Medicare & Medicaid Services (CMS) — 2027 Extension"
     },
     "https://cksaksens.com/global/en-us/pbgc-maximum-pension-guarantee-monthly-cap/": {
       "slug": "pbgc-maximum-pension-guarantee-monthly-cap",
@@ -325,19 +359,27 @@
       "link": "https://cksaksens.com/global/en-gb/scotland-pension-age-winter-heating-payment-rates-clawback/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/scotland-pension-age-winter-heating-payment-rates-clawback.png",
       "board": "Retirement & Wealth Calculators",
-      "template": "vs-comparison",
-      "publishDate": "2026-12-28T14:00:00",
-      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+      "template": "bar-chart",
+      "publishDate": "2026-12-31T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "43d3a4c2e8c7ae98",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Social Security Scotland — Pension Age Winter Heating Payment 2026/27"
     },
     "https://cksaksens.com/global/en-au/retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff/": {
       "slug": "retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff",
-      "title": "ManiInfo Global — 10-Country Tax, Benefit & Retirement Policy Intelligence (2027)",
+      "title": "Retiring at 60 vs 67 Sets $9,680 Age Pension Cashflow Gap (2027)",
       "link": "https://cksaksens.com/global/en-au/retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/retiring-at-60-vs-67-australia-age-pension-assets-test-tradeoff.png",
       "board": "Retirement & Wealth Calculators",
       "template": "check-card",
-      "publishDate": "2026-12-29T14:00:00",
-      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+      "publishDate": "2027-01-01T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "69f56ced8bd64953",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Services Australia — Age Pension Indexation Rates (20 September 2026)"
     },
     "https://cksaksens.com/global/en-us/california-young-child-tax-credit-caleitc-form-3514/": {
       "slug": "california-young-child-tax-credit-caleitc-form-3514",
@@ -365,9 +407,13 @@
       "link": "https://cksaksens.com/global/en-ca/canada-national-heat-pump-rebate-grant-eligibility/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/canada-national-heat-pump-rebate-grant-eligibility.png",
       "board": "US & Canada Tax & Paycheck Guides",
-      "template": "check-card",
-      "publishDate": "2027-01-01T14:00:00",
-      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+      "template": "bar-chart",
+      "publishDate": "2027-01-09T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "5e1a75ab9fff8c44",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Environment and Climate Change Canada — Budget 2026 Chapter 3"
     },
     "https://cksaksens.com/global/en-gb/northern-ireland-childcare-subsidy-203-monthly-cap/": {
       "slug": "northern-ireland-childcare-subsidy-203-monthly-cap",
@@ -425,9 +471,13 @@
       "link": "https://cksaksens.com/global/en-au/nsw-fee-relief-long-day-care-preschool-rebates/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/nsw-fee-relief-long-day-care-preschool-rebates.png",
       "board": "UK, Europe & Global Benefits",
-      "template": "check-card",
-      "publishDate": "2027-01-07T14:00:00",
-      "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+      "template": "vs-comparison",
+      "publishDate": "2027-01-11T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "33a90cdb874a7f97",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "NSW Department of Education — 2027 Fee Relief Program Guidelines"
     },
     "https://cksaksens.com/global/en-nz/nz-term-deposits-vs-pie-funds-28-pir-39-rwt-tax-split/": {
       "slug": "nz-term-deposits-vs-pie-funds-28-pir-39-rwt-tax-split",
@@ -654,6 +704,34 @@
       "contentHash": "f5a70d7f48ee26d3",
       "extractionSource": "wp-html+gemini-v2",
       "sourceLine": "Ofgem — 2026/27 Guaranteed Standards of Performance (GSOP)"
+    },
+    "https://cksaksens.com/global/en-us/ftc-fortnite-refunds-round-3-payout-rules/": {
+      "slug": "ftc-fortnite-refunds-round-3-payout-rules",
+      "title": "FTC Fortnite Refunds Pay $48M Across 669,977 Round 3 Claims (2027)",
+      "link": "https://cksaksens.com/global/en-us/ftc-fortnite-refunds-round-3-payout-rules/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/ftc-fortnite-refunds-round-3-payout-rules.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "check-card",
+      "publishDate": "2027-01-04T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "e7cbc8b5a5740e23",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Federal Trade Commission — FTC v. Epic Games, Inc. (2022 Settlement)"
+    },
+    "https://cksaksens.com/global/en-gb/england-crisis-and-resilience-fund-council-housing-payments/": {
+      "slug": "england-crisis-and-resilience-fund-council-housing-payments",
+      "title": "Crisis and Resilience Fund Pays £858M via English Councils (2027)",
+      "link": "https://cksaksens.com/global/en-gb/england-crisis-and-resilience-fund-council-housing-payments/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/england-crisis-and-resilience-fund-council-housing-payments.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-10T14:00:00",
+      "pinnedAtUtc": "2026-12-29T05:43:05.517Z",
+      "extractorVersion": 2,
+      "contentHash": "563fd96dd87539d4",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "DWP & MHCLG — Crisis and Resilience Fund Grant Determination 31/8363"
     }
   }
 }
