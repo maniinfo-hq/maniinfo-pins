@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAtUtc": "2026-12-27T21:24:57.284Z",
+  "updatedAtUtc": "2026-12-29T03:03:28.507Z",
   "pinnedUrls": [
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction",
     "https://cksaksens.com/benefit-eligibility-finder/#us-2027-ctc-eitc",
@@ -41,7 +41,21 @@
     "https://cksaksens.com/global/en-au/nsw-fee-relief-long-day-care-preschool-rebates/",
     "https://cksaksens.com/global/en-nz/nz-term-deposits-vs-pie-funds-28-pir-39-rwt-tax-split/",
     "https://cksaksens.com/global/en-us/california-minimum-wage-exempt-salary-thresholds-2027/",
-    "https://cksaksens.com/global/en-ca/bc-affordable-child-care-benefit-monthly-rates-income-cutoff/"
+    "https://cksaksens.com/global/en-ca/bc-affordable-child-care-benefit-monthly-rates-income-cutoff/",
+    "https://cksaksens.com/global/en-ca/cra-oas-recovery-tax-clawback-threshold-line-23500/",
+    "https://cksaksens.com/global/en-ca/ontario-gains-seniors-monthly-payment-cutoff/",
+    "https://cksaksens.com/global/en-gb/carer-support-payment-scotland-weekly-rates-rules/",
+    "https://cksaksens.com/global/en-au/australia-transfer-balance-cap-ato-super-pension-limit/",
+    "https://cksaksens.com/global/en-gb/discretionary-assistance-fund-wales-grant-rates/",
+    "https://cksaksens.com/global/en-au/safework-nsw-1000-small-business-rebate-eligibility/",
+    "https://cksaksens.com/global/en-ca/ontario-enhanced-new-housing-rebate-enhr-onhap-2026-2027/",
+    "https://cksaksens.com/global/en-gb/sure-start-maternity-grant-vs-best-start-grant-2026-uk/",
+    "https://cksaksens.com/global/en-au/wa-hardship-utility-grant-scheme-hugs-debt-relief/",
+    "https://cksaksens.com/global/en-gb/uk-household-energy-payment-2027-council-tax-rebate-electricity-vat/",
+    "https://cksaksens.com/global/en-au/solar-victoria-pv-rebate-1400-grant-150k-income-cap/",
+    "https://cksaksens.com/global/en-gb/uk-small-business-rate-relief-2026-2027-rhl-cap-multipliers/",
+    "https://cksaksens.com/global/en-au/qantas-class-action-settlement-payout-eligibility-australia/",
+    "https://cksaksens.com/global/en-gb/ofgem-power-cut-smart-meter-compensation-2026-uk-gsop/"
   ],
   "pins": {
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction": {
@@ -443,6 +457,146 @@
       "template": "check-card",
       "publishDate": "2027-01-10T14:00:00",
       "pinnedAtUtc": "2026-12-27T21:24:57.284Z"
+    },
+    "https://cksaksens.com/global/en-ca/cra-oas-recovery-tax-clawback-threshold-line-23500/": {
+      "slug": "cra-oas-recovery-tax-clawback-threshold-line-23500",
+      "title": "CRA Raises OAS Recovery Tax Threshold to $97,801 at 15% (2027)",
+      "link": "https://cksaksens.com/global/en-ca/cra-oas-recovery-tax-clawback-threshold-line-23500/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/cra-oas-recovery-tax-clawback-threshold-line-23500.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "vs-comparison",
+      "publishDate": "2026-12-30T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-ca/ontario-gains-seniors-monthly-payment-cutoff/": {
+      "slug": "ontario-gains-seniors-monthly-payment-cutoff",
+      "title": "Ontario GAINS Sets $92 Monthly Cap for Low-Income Seniors (2027)",
+      "link": "https://cksaksens.com/global/en-ca/ontario-gains-seniors-monthly-payment-cutoff/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/ontario-gains-seniors-monthly-payment-cutoff.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "bar-chart",
+      "publishDate": "2026-12-31T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-gb/carer-support-payment-scotland-weekly-rates-rules/": {
+      "slug": "carer-support-payment-scotland-weekly-rates-rules",
+      "title": "Carer Support Payment Scotland Pays £98.15 Weekly Total (2027)",
+      "link": "https://cksaksens.com/global/en-gb/carer-support-payment-scotland-weekly-rates-rules/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/carer-support-payment-scotland-weekly-rates-rules.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-01T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-au/australia-transfer-balance-cap-ato-super-pension-limit/": {
+      "slug": "australia-transfer-balance-cap-ato-super-pension-limit",
+      "title": "ATO Raises Transfer Balance Cap to $2.1M: Who Qualifies (2027)",
+      "link": "https://cksaksens.com/global/en-au/australia-transfer-balance-cap-ato-super-pension-limit/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/australia-transfer-balance-cap-ato-super-pension-limit.png",
+      "board": "Retirement & Wealth Calculators",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-02T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-gb/discretionary-assistance-fund-wales-grant-rates/": {
+      "slug": "discretionary-assistance-fund-wales-grant-rates",
+      "title": "Discretionary Assistance Fund Raises Off-Grid Cap to £750 (2027)",
+      "link": "https://cksaksens.com/global/en-gb/discretionary-assistance-fund-wales-grant-rates/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/discretionary-assistance-fund-wales-grant-rates.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "bar-chart",
+      "publishDate": "2027-01-03T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-au/safework-nsw-1000-small-business-rebate-eligibility/": {
+      "slug": "safework-nsw-1000-small-business-rebate-eligibility",
+      "title": "SafeWork NSW Pays $1,000 Small Business Rebate Under 50 FTE (2027)",
+      "link": "https://cksaksens.com/global/en-au/safework-nsw-1000-small-business-rebate-eligibility/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/safework-nsw-1000-small-business-rebate-eligibility.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-04T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-ca/ontario-enhanced-new-housing-rebate-enhr-onhap-2026-2027/": {
+      "slug": "ontario-enhanced-new-housing-rebate-enhr-onhap-2026-2027",
+      "title": "Ontario New Housing Rebate Unlocks $130,000 HST Relief (2027)",
+      "link": "https://cksaksens.com/global/en-ca/ontario-enhanced-new-housing-rebate-enhr-onhap-2026-2027/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/ontario-enhanced-new-housing-rebate-enhr-onhap-2026-2027.png",
+      "board": "US & Canada Tax & Paycheck Guides",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-05T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-gb/sure-start-maternity-grant-vs-best-start-grant-2026-uk/": {
+      "slug": "sure-start-maternity-grant-vs-best-start-grant-2026-uk",
+      "title": "Sure Start vs Best Start Grant: Who Qualifies for £1,460? (2027)",
+      "link": "https://cksaksens.com/global/en-gb/sure-start-maternity-grant-vs-best-start-grant-2026-uk/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/sure-start-maternity-grant-vs-best-start-grant-2026-uk.png",
+      "board": "Global Cost of Living & Data Stories",
+      "template": "bar-chart",
+      "publishDate": "2027-01-06T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-au/wa-hardship-utility-grant-scheme-hugs-debt-relief/": {
+      "slug": "wa-hardship-utility-grant-scheme-hugs-debt-relief",
+      "title": "WA Hardship Utility Grant Pays Up to $1,060: How to Claim (2027)",
+      "link": "https://cksaksens.com/global/en-au/wa-hardship-utility-grant-scheme-hugs-debt-relief/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/wa-hardship-utility-grant-scheme-hugs-debt-relief.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-07T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-gb/uk-household-energy-payment-2027-council-tax-rebate-electricity-vat/": {
+      "slug": "uk-household-energy-payment-2027-council-tax-rebate-electricity-vat",
+      "title": "UK Energy Payment Cuts Bills With £100 Council Tax Rebate (2027)",
+      "link": "https://cksaksens.com/global/en-gb/uk-household-energy-payment-2027-council-tax-rebate-electricity-vat/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/uk-household-energy-payment-2027-council-tax-rebate-electricity-vat.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-08T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-au/solar-victoria-pv-rebate-1400-grant-150k-income-cap/": {
+      "slug": "solar-victoria-pv-rebate-1400-grant-150k-income-cap",
+      "title": "Solar Victoria Sets $1,400 PV Rebate Under $150k Income Cap (2027)",
+      "link": "https://cksaksens.com/global/en-au/solar-victoria-pv-rebate-1400-grant-150k-income-cap/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/solar-victoria-pv-rebate-1400-grant-150k-income-cap.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "bar-chart",
+      "publishDate": "2027-01-09T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-gb/uk-small-business-rate-relief-2026-2027-rhl-cap-multipliers/": {
+      "slug": "uk-small-business-rate-relief-2026-2027-rhl-cap-multipliers",
+      "title": "UK Business Rate Relief Cuts Multipliers to 38.2p & £18k Cap (2027)",
+      "link": "https://cksaksens.com/global/en-gb/uk-small-business-rate-relief-2026-2027-rhl-cap-multipliers/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/uk-small-business-rate-relief-2026-2027-rhl-cap-multipliers.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "check-card",
+      "publishDate": "2027-01-10T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-au/qantas-class-action-settlement-payout-eligibility-australia/": {
+      "slug": "qantas-class-action-settlement-payout-eligibility-australia",
+      "title": "Qantas Class Action Sets $105M Fund: Who Claims Payouts (2027)",
+      "link": "https://cksaksens.com/global/en-au/qantas-class-action-settlement-payout-eligibility-australia/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/qantas-class-action-settlement-payout-eligibility-australia.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "vs-comparison",
+      "publishDate": "2027-01-11T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+    },
+    "https://cksaksens.com/global/en-gb/ofgem-power-cut-smart-meter-compensation-2026-uk-gsop/": {
+      "slug": "ofgem-power-cut-smart-meter-compensation-2026-uk-gsop",
+      "title": "Ofgem Power Cut Payouts: £100–£2,235 & £40 Auto-Claims (2027)",
+      "link": "https://cksaksens.com/global/en-gb/ofgem-power-cut-smart-meter-compensation-2026-uk-gsop/",
+      "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/ofgem-power-cut-smart-meter-compensation-2026-uk-gsop.png",
+      "board": "UK, Europe & Global Benefits",
+      "template": "bar-chart",
+      "publishDate": "2027-01-12T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
     }
   }
 }
