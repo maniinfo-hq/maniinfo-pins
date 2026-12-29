@@ -1,6 +1,7 @@
 {
-  "version": 1,
-  "updatedAtUtc": "2026-12-29T03:03:28.507Z",
+  "version": 2,
+  "extractorVersion": 2,
+  "updatedAtUtc": "2026-12-29T03:50:36.044Z",
   "pinnedUrls": [
     "https://cksaksens.com/take-home-pay-calculator/#us-2027-standard-deduction",
     "https://cksaksens.com/benefit-eligibility-finder/#us-2027-ctc-eitc",
@@ -466,7 +467,11 @@
       "board": "US & Canada Tax & Paycheck Guides",
       "template": "vs-comparison",
       "publishDate": "2026-12-30T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "e5f08fb8b01553b8",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Canada Revenue Agency & Service Canada — Old Age Security Act"
     },
     "https://cksaksens.com/global/en-ca/ontario-gains-seniors-monthly-payment-cutoff/": {
       "slug": "ontario-gains-seniors-monthly-payment-cutoff",
@@ -474,9 +479,13 @@
       "link": "https://cksaksens.com/global/en-ca/ontario-gains-seniors-monthly-payment-cutoff/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/ontario-gains-seniors-monthly-payment-cutoff.png",
       "board": "US & Canada Tax & Paycheck Guides",
-      "template": "bar-chart",
-      "publishDate": "2026-12-31T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "template": "vs-comparison",
+      "publishDate": "2027-01-02T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "5c7d1c4e375381a1",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Ontario Ministry of Finance — 2026–2027 GAINS Benefit Rate Tables"
     },
     "https://cksaksens.com/global/en-gb/carer-support-payment-scotland-weekly-rates-rules/": {
       "slug": "carer-support-payment-scotland-weekly-rates-rules",
@@ -484,9 +493,13 @@
       "link": "https://cksaksens.com/global/en-gb/carer-support-payment-scotland-weekly-rates-rules/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/carer-support-payment-scotland-weekly-rates-rules.png",
       "board": "UK, Europe & Global Benefits",
-      "template": "check-card",
-      "publishDate": "2027-01-01T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "template": "bar-chart",
+      "publishDate": "2026-12-31T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "1bea9d9df7e269be",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Social Security Scotland — Carer Support Payment 2026/27 Rates"
     },
     "https://cksaksens.com/global/en-au/australia-transfer-balance-cap-ato-super-pension-limit/": {
       "slug": "australia-transfer-balance-cap-ato-super-pension-limit",
@@ -494,9 +507,13 @@
       "link": "https://cksaksens.com/global/en-au/australia-transfer-balance-cap-ato-super-pension-limit/",
       "mediaUrl": "https://maniinfo-hq.github.io/maniinfo-pins/pins/2026-12/australia-transfer-balance-cap-ato-super-pension-limit.png",
       "board": "Retirement & Wealth Calculators",
-      "template": "vs-comparison",
-      "publishDate": "2027-01-02T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "template": "check-card",
+      "publishDate": "2027-01-01T14:00:00",
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "6469d068d9c896e0",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Australian Taxation Office (ATO) — QC18123, QC107382 & LCR 2017/1"
     },
     "https://cksaksens.com/global/en-gb/discretionary-assistance-fund-wales-grant-rates/": {
       "slug": "discretionary-assistance-fund-wales-grant-rates",
@@ -506,7 +523,11 @@
       "board": "UK, Europe & Global Benefits",
       "template": "bar-chart",
       "publishDate": "2027-01-03T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "1fa7444c1cc14e63",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Welsh Government & GOV.WALES DAF Guidance (July 2026)"
     },
     "https://cksaksens.com/global/en-au/safework-nsw-1000-small-business-rebate-eligibility/": {
       "slug": "safework-nsw-1000-small-business-rebate-eligibility",
@@ -516,7 +537,11 @@
       "board": "UK, Europe & Global Benefits",
       "template": "check-card",
       "publishDate": "2027-01-04T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "5c5606fb33dafafc",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "SafeWork NSW Small Business Rebate Program Guidelines (Ongoing)"
     },
     "https://cksaksens.com/global/en-ca/ontario-enhanced-new-housing-rebate-enhr-onhap-2026-2027/": {
       "slug": "ontario-enhanced-new-housing-rebate-enhr-onhap-2026-2027",
@@ -526,7 +551,11 @@
       "board": "US & Canada Tax & Paycheck Guides",
       "template": "vs-comparison",
       "publishDate": "2027-01-05T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "35bd4eb4c879315a",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "CRA GST/HST Notice 346 & Ontario Ministry of Finance (2026–2027)"
     },
     "https://cksaksens.com/global/en-gb/sure-start-maternity-grant-vs-best-start-grant-2026-uk/": {
       "slug": "sure-start-maternity-grant-vs-best-start-grant-2026-uk",
@@ -536,7 +565,11 @@
       "board": "Global Cost of Living & Data Stories",
       "template": "bar-chart",
       "publishDate": "2027-01-06T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "ab8f6f9831279e51",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "DWP (SI 2005/3061) & Social Security Scotland (SSI 2018/370)"
     },
     "https://cksaksens.com/global/en-au/wa-hardship-utility-grant-scheme-hugs-debt-relief/": {
       "slug": "wa-hardship-utility-grant-scheme-hugs-debt-relief",
@@ -546,7 +579,11 @@
       "board": "UK, Europe & Global Benefits",
       "template": "check-card",
       "publishDate": "2027-01-07T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "bdc33068a3b563b4",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "WA Department of Communities — HUGS Guidelines 2026–27"
     },
     "https://cksaksens.com/global/en-gb/uk-household-energy-payment-2027-council-tax-rebate-electricity-vat/": {
       "slug": "uk-household-energy-payment-2027-council-tax-rebate-electricity-vat",
@@ -556,7 +593,11 @@
       "board": "UK, Europe & Global Benefits",
       "template": "vs-comparison",
       "publishDate": "2027-01-08T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "491f41b473a92ee7",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "MHCLG Council Tax Information Letter 7/2026 & Budget 2026"
     },
     "https://cksaksens.com/global/en-au/solar-victoria-pv-rebate-1400-grant-150k-income-cap/": {
       "slug": "solar-victoria-pv-rebate-1400-grant-150k-income-cap",
@@ -566,7 +607,11 @@
       "board": "UK, Europe & Global Benefits",
       "template": "bar-chart",
       "publishDate": "2027-01-09T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "6dd49d7d31a3a197",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Solar Victoria — Solar Panel (PV) Rebate Guidelines (14 Dec 2026)"
     },
     "https://cksaksens.com/global/en-gb/uk-small-business-rate-relief-2026-2027-rhl-cap-multipliers/": {
       "slug": "uk-small-business-rate-relief-2026-2027-rhl-cap-multipliers",
@@ -576,7 +621,11 @@
       "board": "UK, Europe & Global Benefits",
       "template": "check-card",
       "publishDate": "2027-01-10T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "1be2a2032b70d012",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "MHCLG — Business Rates Information Letters 2/2026 & 8/2026"
     },
     "https://cksaksens.com/global/en-au/qantas-class-action-settlement-payout-eligibility-australia/": {
       "slug": "qantas-class-action-settlement-payout-eligibility-australia",
@@ -586,7 +635,11 @@
       "board": "UK, Europe & Global Benefits",
       "template": "vs-comparison",
       "publishDate": "2027-01-11T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "17b103805054701a",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Federal Court of Australia — 7 December 2026 Settlement Judgment"
     },
     "https://cksaksens.com/global/en-gb/ofgem-power-cut-smart-meter-compensation-2026-uk-gsop/": {
       "slug": "ofgem-power-cut-smart-meter-compensation-2026-uk-gsop",
@@ -596,7 +649,11 @@
       "board": "UK, Europe & Global Benefits",
       "template": "bar-chart",
       "publishDate": "2027-01-12T14:00:00",
-      "pinnedAtUtc": "2026-12-29T03:03:28.507Z"
+      "pinnedAtUtc": "2026-12-29T03:50:36.044Z",
+      "extractorVersion": 2,
+      "contentHash": "f5a70d7f48ee26d3",
+      "extractionSource": "wp-html+gemini-v2",
+      "sourceLine": "Ofgem — 2026/27 Guaranteed Standards of Performance (GSOP)"
     }
   }
 }
